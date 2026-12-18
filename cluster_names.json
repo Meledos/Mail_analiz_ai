@@ -1,0 +1,152 @@
+[
+  {
+    "cluster":0,
+    "folder_name":"application, job, position, job application, recent job",
+    "keywords":"application, job, position, job application, recent job, application dear, dear applicant, applicant, applicant thank, hiring"
+  },
+  {
+    "cluster":1,
+    "folder_name":"webinar, marketing, upcoming webinar, digital, digital marketing",
+    "keywords":"webinar, marketing, upcoming webinar, digital, digital marketing, marketing strategies, strategies, register, register secure, strategies dear"
+  },
+  {
+    "cluster":2,
+    "folder_name":"newsletter, monthly newsletter, updates monthly, updates, latest",
+    "keywords":"newsletter, monthly newsletter, updates monthly, updates, latest, stay informed, newsletter dear, stay, exciting, community"
+  },
+  {
+    "cluster":3,
+    "folder_name":"flight, paris, trip paris, booking, flight booking",
+    "keywords":"flight, paris, trip paris, booking, flight booking, departure, travel, trip, paris flight, upcoming trip"
+  },
+  {
+    "cluster":4,
+    "folder_name":"flight, booking, flight booking, airport, jfk",
+    "keywords":"flight, booking, flight booking, airport, jfk, departure, new york, york, 00 jfk, london"
+  },
+  {
+    "cluster":5,
+    "folder_name":"flight, booking, flight booking, departure, angeles",
+    "keywords":"flight, booking, flight booking, departure, angeles, los, los angeles, york los, york, new york"
+  },
+  {
+    "cluster":6,
+    "folder_name":"flight, upcoming flight, inconvenience, departure time, departure",
+    "keywords":"flight, upcoming flight, inconvenience, departure time, departure, inconvenience cause, apologize inconvenience, apologize, cause, change"
+  },
+  {
+    "cluster":7,
+    "folder_name":"payment, invoice, reminder, late fees, fees",
+    "keywords":"payment, invoice, reminder, late fees, fees, avoid late, late, payment invoice, reminder payment, avoid"
+  },
+  {
+    "cluster":8,
+    "folder_name":"payment, reminder, subscription, avoid, customer",
+    "keywords":"payment, reminder, subscription, avoid, customer, customer friendly, monthly, monthly subscription, reminder payment, service"
+  },
+  {
+    "cluster":9,
+    "folder_name":"gala, charity, annual, annual charity, charity gala",
+    "keywords":"gala, charity, annual, annual charity, charity gala, gala dear, company gala, invitation annual, ballroom, rsvp"
+  },
+  {
+    "cluster":10,
+    "folder_name":"family, reunion, family reunion, upcoming family, dear family",
+    "keywords":"family, reunion, family reunion, upcoming family, dear family, family members, reunion event, event, games, park"
+  },
+  {
+    "cluster":11,
+    "folder_name":"meeting, rescheduled, circumstances, rescheduled dear, unforeseen",
+    "keywords":"meeting, rescheduled, circumstances, rescheduled dear, unforeseen, unforeseen circumstances, meeting rescheduled, update meeting, understanding, dear team"
+  },
+  {
+    "cluster":12,
+    "folder_name":"meeting, team meeting, reminder, meeting scheduled, upcoming team",
+    "keywords":"meeting, team meeting, reminder, meeting scheduled, upcoming team, regards reminder, come prepared, reminder upcoming, come, monthly team"
+  },
+  {
+    "cluster":13,
+    "folder_name":"product, exciting updates, launch, customers thrilled, exciting",
+    "keywords":"product, exciting updates, launch, customers thrilled, exciting, valued customers, customers, latest, thrilled, line"
+  },
+  {
+    "cluster":14,
+    "folder_name":"policies, company policies, changes company, changes, company",
+    "keywords":"policies, company policies, changes company, changes, company, regarding remote, policies dear, work, remote work, remote"
+  },
+  {
+    "cluster":15,
+    "folder_name":"meeting, meeting confirmation, tomorrow, confirmation tomorrow, forward productive",
+    "keywords":"meeting, meeting confirmation, tomorrow, confirmation tomorrow, forward productive, productive, meeting scheduled, conference room, regards meeting, 00 conference"
+  },
+  {
+    "cluster":16,
+    "folder_name":"offer, exclusive, limited time, limited, inside",
+    "keywords":"offer, exclusive, limited time, limited, inside, 20, team exclusive, customer, miss, don miss"
+  },
+  {
+    "cluster":17,
+    "folder_name":"sale, summer, summer sale, exclusive summer, exclusive",
+    "keywords":"sale, summer, summer sale, exclusive summer, exclusive, wardrobe, 50, miss, don miss, limited"
+  },
+  {
+    "cluster":18,
+    "folder_name":"quarterly business, meeting, business review, quarterly, reminder quarterly",
+    "keywords":"quarterly business, meeting, business review, quarterly, reminder quarterly, review, reminder, review meeting, review dear, business"
+  },
+  {
+    "cluster":19,
+    "folder_name":"meeting, team meeting, agenda, upcoming team, meeting scheduled",
+    "keywords":"meeting, team meeting, agenda, upcoming team, meeting scheduled, meeting agenda, dear team, productive, agenda dear, forward productive"
+  },
+  {
+    "cluster":20,
+    "folder_name":"recent purchase, purchase, recent, order, delay",
+    "keywords":"recent purchase, purchase, recent, order, delay, customer, purchase dear, diligently, working diligently, delay processing"
+  },
+  {
+    "cluster":21,
+    "folder_name":"recent purchase, purchase, customer, recent, purchase dear",
+    "keywords":"recent purchase, purchase, customer, recent, purchase dear, regarding recent, customer support, support team, hope enjoying, support"
+  },
+  {
+    "cluster":22,
+    "folder_name":"travel, upcoming travel, itinerary, hotel, flight",
+    "keywords":"travel, upcoming travel, itinerary, hotel, flight, booking, trip, reservation, travel itinerary, travel plans"
+  },
+  {
+    "cluster":23,
+    "folder_name":"flight, booking, flight booking, departure, london",
+    "keywords":"flight, booking, flight booking, departure, london, new york, york, york london, confirmation flight, confirm flight"
+  },
+  {
+    "cluster":24,
+    "folder_name":"picnic, company picnic, annual company, company, annual",
+    "keywords":"picnic, company picnic, annual company, company, annual, food, central, central park, park, fun"
+  },
+  {
+    "cluster":25,
+    "folder_name":"account, security, customer, account dear, update",
+    "keywords":"account, security, customer, account dear, update, account security, important, changes, update account, important update"
+  },
+  {
+    "cluster":26,
+    "folder_name":"payment, new payment, pay, billing, options",
+    "keywords":"payment, new payment, pay, billing, options, payment options, new, update new, customer, update"
+  },
+  {
+    "cluster":27,
+    "folder_name":"building event, team building, building, event, upcoming team",
+    "keywords":"building event, team building, building, event, upcoming team, fun, activities, event scheduled, announce, excited announce"
+  },
+  {
+    "cluster":28,
+    "folder_name":"event, annual, company, networking, annual company",
+    "keywords":"event, annual, company, networking, annual company, company event, rsvp, upcoming company, dear team, seeing"
+  },
+  {
+    "cluster":-1,
+    "folder_name":"Uncategorized",
+    "keywords":""
+  }
+]
