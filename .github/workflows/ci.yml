@@ -27,3 +27,11 @@ jobs:
             -v "${{ github.workspace }}/requirements-test.txt:/app/requirements-test.txt:ro" \
             smartmail-test \
             sh -c "python -m pip install -r requirements-test.txt && python -m pytest tests/ -v"
+
+      - name: Run Quality Gate
+        run: |
+          docker run --rm \
+            -v "${{ github.workspace }}/data:/app/data:ro" \
+            -v "${{ github.workspace }}/artifacts:/app/artifacts:ro" \
+            smartmail-test \
+            python -m src.ci_gate
