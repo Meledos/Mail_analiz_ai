@@ -1,0 +1,176 @@
+[
+  {
+    "id": 1,
+    "subject": "Your seat to Paris is confirmed",
+    "body": "Your reservation for the morning flight from Boston to Paris is confirmed. Seat 14A is yours. Check-in opens 24 hours before departure.",
+    "topic": "flights",
+    "expected_noise": false,
+    "expected_keywords": [
+      "flight",
+      "airfare",
+      "airline"
+    ]
+  },
+  {
+    "id": 2,
+    "subject": "New departure time for your flight",
+    "body": "We apologize for the inconvenience. Your flight to Madrid will now depart at 18:40 instead of 16:15. Your boarding pass is still valid.",
+    "topic": "flights",
+    "expected_noise": false,
+    "expected_keywords": [
+      "flight",
+      "airline",
+      "departure"
+    ]
+  },
+  {
+    "id": 3,
+    "subject": "E-ticket for your return journey",
+    "body": "We have issued your electronic ticket for the return flight from London to New York. Please show your passport at the airline counter.",
+    "topic": "flights",
+    "expected_noise": false,
+    "expected_keywords": [
+      "flight",
+      "airline",
+      "airfare"
+    ]
+  },
+  {
+    "id": 4,
+    "subject": "Design review moved to Thursday",
+    "body": "Could we reschedule our team meeting? The prototype will be ready a day later than planned. I moved the calendar invite to Thursday at 11.",
+    "topic": "meetings",
+    "expected_noise": false,
+    "expected_keywords": [
+      "meeting",
+      "rescheduled",
+      "reschedule"
+    ]
+  },
+  {
+    "id": 5,
+    "subject": "Agenda for the weekly team meeting",
+    "body": "We will review the backlog, assign owners for open issues and agree on a release date. Please add discussion points to the agenda by noon.",
+    "topic": "meetings",
+    "expected_noise": false,
+    "expected_keywords": [
+      "meeting",
+      "agenda"
+    ]
+  },
+  {
+    "id": 6,
+    "subject": "Room change for tomorrow",
+    "body": "Our quarterly business review will take place in Room 204. The meeting still starts at nine. Please bring the revised sales figures.",
+    "topic": "meetings",
+    "expected_noise": false,
+    "expected_keywords": [
+      "meeting",
+      "quarterly business",
+      "business review"
+    ]
+  },
+  {
+    "id": 7,
+    "subject": "Invoice 4821 is due on Friday",
+    "body": "Our records show an outstanding balance of $84 for the last billing period. Please arrange payment by Friday to avoid a late fee.",
+    "topic": "finance",
+    "expected_noise": false,
+    "expected_keywords": [
+      "invoice",
+      "payment",
+      "billing"
+    ]
+  },
+  {
+    "id": 8,
+    "subject": "New payment method added",
+    "body": "Your new card is now the default payment method for monthly billing. Future charges will go to this card.",
+    "topic": "finance",
+    "expected_noise": false,
+    "expected_keywords": [
+      "payment",
+      "billing"
+    ]
+  },
+  {
+    "id": 9,
+    "subject": "Next step for the analyst role",
+    "body": "Thank you for applying for the data analyst position. We reviewed your application and would like to invite you to an interview next week.",
+    "topic": "jobs",
+    "expected_noise": false,
+    "expected_keywords": [
+      "job",
+      "application",
+      "interview",
+      "hiring"
+    ]
+  },
+  {
+    "id": 10,
+    "subject": "We received your resume",
+    "body": "Your application for the backend engineer position is complete. Our hiring team will review your portfolio and contact shortlisted candidates.",
+    "topic": "jobs",
+    "expected_noise": false,
+    "expected_keywords": [
+      "job",
+      "application",
+      "hiring",
+      "position"
+    ]
+  },
+  {
+    "id": 11,
+    "subject": "Summer clearance ends tonight",
+    "body": "Save 30% on sandals and swimwear in our summer sale. The discount applies automatically at checkout until midnight.",
+    "topic": "promotions",
+    "expected_noise": false,
+    "expected_keywords": [
+      "sale",
+      "offer",
+      "discount",
+      "promotion"
+    ]
+  },
+  {
+    "id": 12,
+    "subject": "A weekend offer for members",
+    "body": "Use code WEEKEND at checkout for 20% off your next purchase. This exclusive offer expires on Sunday evening.",
+    "topic": "promotions",
+    "expected_noise": false,
+    "expected_keywords": [
+      "offer",
+      "sale",
+      "discount",
+      "promotion"
+    ]
+  },
+  {
+    "id": 13,
+    "subject": "New sign-in on your account",
+    "body": "We noticed a login from a new device. If this was not you, review active sessions in your account security settings and change your password.",
+    "topic": "security",
+    "expected_noise": false,
+    "expected_keywords": [
+      "security",
+      "login",
+      "password"
+    ]
+  },
+  {
+    "id": 14,
+    "subject": "Orchid roots after repotting",
+    "body": "The lower roots on my orchid turned silver after I changed the bark. Should I water it now or wait until the pot is lighter?",
+    "topic": "other",
+    "expected_noise": true,
+    "expected_keywords": []
+  },
+  {
+    "id": 15,
+    "subject": "A faint streak near Saturn",
+    "body": "I stacked forty exposures from the backyard telescope. The streak appears in just two frames. Could it be a satellite passing through the field of view?",
+    "topic": "other",
+    "expected_noise": true,
+    "expected_keywords": []
+  }
+]

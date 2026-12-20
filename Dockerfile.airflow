@@ -1,0 +1,32 @@
+FROM apache/airflow:3.4.1-python3.12
+
+USER root
+
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    libgomp1 \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN python -m venv /opt/smartmail_venv
+
+COPY requirements.txt /app/requirements.txt
+COPY requirements-airflow.txt /app/requirements-airflow.txt
+
+RUN /opt/smartmail_venv/bin/python -m pip install \
+    --no-cache-dir --upgrade pip
+
+RUN /opt/smartmail_venv/bin/python -m pip install \
+    --no-cache-dir torch==2.16.0 \
+    --index-url https://download.pytorch.org/whl/cpu
+
+RUN /opt/smartmail_venv/bin/python -m pip install \
+    --no-cache-dir -r /app/requirements-airflow.txt
+
+COPY --chown=airflow:root src/ /app/src/
+
+USER airflow
+
+ENV PYTHONDONTWRITEBYTECODE=1
+ENV PYTHONUNBUFFERED=1
+ENV SMARTMAIL_PYTHON=/opt/smartmail_venv/bin/python
