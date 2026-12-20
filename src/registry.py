@@ -64,39 +64,52 @@ def register_model():
 def promote_model(version):
     client = get_client()
 
-    registered_model = client.get_registered_model(
-        REGISTERED_MODEL_NAME
-    )
-
-    aliases = registered_model.aliases
     version = str(version)
 
-    if aliases.get(CANDIDATE_ALIAS) != version:
-        raise ValueError('Указанная версия не является кандидатом')
+    candidate = client.get_model_version_by_alias(
+        REGISTERED_MODEL_NAME,
+        CANDIDATE_ALIAS
+    )
+
+    candidate_version = str(candidate.version)
+
+    print(f"Версия кандидата: {candidate_version}")
+    print(f"Версия для публикации: {version}")
+
+    if candidate_version != version:
+        raise ValueError(
+            "Указанная версия не является кандидатом"
+        )
 
     model = mlflow.pyfunc.load_model(
-        f'models:/{REGISTERED_MODEL_NAME}/{version}'
+        f"models:/{REGISTERED_MODEL_NAME}/{version}"
     )
 
     test_data = pd.DataFrame([
         {
-            'subject': 'Flight Booking Confirmation',
-            'body': 'Your flight to London has been confirmed.'
+            "subject": "Flight Booking Confirmation",
+            "body": "Your flight to London has been confirmed."
         }
     ])
 
     prediction = model.predict(test_data)
 
-    if len(prediction) != 1 or 'cluster' not in prediction:
-        raise ValueError('Модель не прошла проверку предсказания')
+    if len(prediction) != 1 or "cluster" not in prediction:
+        raise ValueError(
+            "Модель не прошла проверку предсказания"
+        )
 
-    old_version = aliases.get(CHAMPION_ALIAS)
+    registered_model = client.get_registered_model(
+        REGISTERED_MODEL_NAME
+    )
 
-    if old_version and old_version != version:
+    old_version = registered_model.aliases.get(CHAMPION_ALIAS)
+
+    if old_version is not None and str(old_version) != version:
         client.set_registered_model_alias(
             REGISTERED_MODEL_NAME,
             PREVIOUS_ALIAS,
-            old_version
+            str(old_version)
         )
 
     client.set_registered_model_alias(
@@ -110,7 +123,7 @@ def promote_model(version):
         CANDIDATE_ALIAS
     )
 
-    print(f'Рабочая версия модели: {version}')
+    print(f"Рабочая версия модели: {version}")
 
 
 def load_registered_model(alias=CHAMPION_ALIAS):
