@@ -1,0 +1,95 @@
+{
+    "eval_hash": "990846a5bd06b51e3713cb681d07f816407894f33a089f1a98b7d5658546e074",
+    "predictions": [
+        {
+            "id": 1,
+            "cluster": 3,
+            "folder_name": "flight, paris, trip paris, booking, flight booking",
+            "strength": 0.9924735103536517
+        },
+        {
+            "id": 2,
+            "cluster": 6,
+            "folder_name": "flight, upcoming flight, inconvenience, departure time, departure",
+            "strength": 0.4827941898502159
+        },
+        {
+            "id": 3,
+            "cluster": 23,
+            "folder_name": "flight, booking, flight booking, departure, london",
+            "strength": 0.6342208112406834
+        },
+        {
+            "id": 4,
+            "cluster": 11,
+            "folder_name": "meeting, rescheduled, circumstances, rescheduled dear, unforeseen",
+            "strength": 0.5877206104741708
+        },
+        {
+            "id": 5,
+            "cluster": 19,
+            "folder_name": "meeting, team meeting, agenda, upcoming team, meeting scheduled",
+            "strength": 1.0
+        },
+        {
+            "id": 6,
+            "cluster": 18,
+            "folder_name": "quarterly business, meeting, business review, quarterly, reminder quarterly",
+            "strength": 1.0
+        },
+        {
+            "id": 7,
+            "cluster": 7,
+            "folder_name": "payment, invoice, reminder, late fees, fees",
+            "strength": 1.0
+        },
+        {
+            "id": 8,
+            "cluster": 26,
+            "folder_name": "payment, new payment, pay, billing, options",
+            "strength": 0.813380074714892
+        },
+        {
+            "id": 9,
+            "cluster": 0,
+            "folder_name": "application, job, position, job application, recent job",
+            "strength": 1.0
+        },
+        {
+            "id": 10,
+            "cluster": 0,
+            "folder_name": "application, job, position, job application, recent job",
+            "strength": 1.0
+        },
+        {
+            "id": 11,
+            "cluster": 17,
+            "folder_name": "sale, summer, summer sale, exclusive summer, exclusive",
+            "strength": 0.6364514954878076
+        },
+        {
+            "id": 12,
+            "cluster": 16,
+            "folder_name": "offer, exclusive, limited time, limited, inside",
+            "strength": 1.0
+        },
+        {
+            "id": 13,
+            "cluster": 25,
+            "folder_name": "account, security, customer, account dear, update",
+            "strength": 1.0
+        },
+        {
+            "id": 14,
+            "cluster": 26,
+            "folder_name": "payment, new payment, pay, billing, options",
+            "strength": 0.7593227013804962
+        },
+        {
+            "id": 15,
+            "cluster": -1,
+            "folder_name": "Uncategorized",
+            "strength": 0.0
+        }
+    ]
+}

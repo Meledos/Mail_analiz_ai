@@ -93,3 +93,45 @@ def test_invalid_request(client):
     )
 
     assert response.status_code == 422
+
+
+def test_version(client):
+    response = client.get("/version")
+
+    assert response.status_code == 200
+    assert response.json()["version"] == "4"
+
+
+def test_request_id(client):
+    response = client.post(
+        "/predict",
+        json={
+            "subject": "Flight Booking",
+            "body": "Your flight is confirmed."
+        }
+    )
+
+    assert response.status_code == 200
+    assert "request_id" in response.json()
+    assert response.json()["request_id"] == response.headers["X-Request-ID"]
+
+
+def test_error_request_id(client):
+    response = client.post(
+        "/predict",
+        json={
+            "subject": "",
+            "body": ""
+        }
+    )
+
+    assert response.status_code == 422
+    assert "X-Request-ID" in response.headers
+
+
+@pytest.fixture(autouse=True)
+def temporary_logs(tmp_path, monkeypatch):
+    monkeypatch.setattr(
+        "src.logger.LOG_PATH",
+        tmp_path / "requests.jsonl"
+    )
